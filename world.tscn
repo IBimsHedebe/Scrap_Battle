@@ -1,0 +1,14 @@
+[gd_scene format=3 uid="uid://c2l85i8je33td"]
+
+[ext_resource type="Script" uid="uid://dhrqebwcfdgyx" path="res://world.gd" id="1_f3sb7"]
+
+[sub_resource type="WorldBoundaryShape3D" id="WorldBoundaryShape3D_gv5m4"]
+
+[node name="World" type="Node3D" unique_id=1506708442]
+script = ExtResource("1_f3sb7")
+
+[node name="StaticBody3D" type="StaticBody3D" parent="." unique_id=1513648832]
+
+[node name="CollisionShape3D" type="CollisionShape3D" parent="StaticBody3D" unique_id=2123060165]
+shape = SubResource("WorldBoundaryShape3D_gv5m4")
+debug_color = Color(2.8878452e-07, 0.5910251, 0.75073344, 0.41960785)

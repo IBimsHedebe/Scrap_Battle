@@ -1,0 +1,7 @@
+[gd_scene format=3 uid="uid://dwvs3q0gkubt6"]
+
+[ext_resource type="PackedScene" uid="uid://kbjfkuyun23d" path="res://base_entity.tscn" id="1_mbxyh"]
+
+[node name="Enemy_1" type="Node3D" unique_id=2131136296]
+
+[node name="Base_Entity" parent="." unique_id=1550720818 instance=ExtResource("1_mbxyh")]
